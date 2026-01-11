@@ -1,0 +1,902 @@
+[
+    {
+        "id": 1,
+        "nome": "Seu João Silva",
+        "idade": 72,
+        "renda": 2500.00,
+        "patrimonio": 300000.00,
+        "perfil": "Conservador",
+        "metas": "Proteger a herança da inflação sem risco nenhum de perder principal."
+    },
+    {
+        "id": 2,
+        "nome": "Enzo Gabriel",
+        "idade": 19,
+        "renda": 600.00,
+        "patrimonio": 0.00,
+        "perfil": "Arrojado",
+        "metas": "Ficar milionário com criptomoedas meme antes dos 21 anos."
+    },
+    {
+        "id": 3,
+        "nome": "Maria Helena",
+        "idade": 45,
+        "renda": 15000.00,
+        "patrimonio": 50000.00,
+        "perfil": "Moderado",
+        "metas": "Aposentadoria tranquila daqui a 15 anos e pagar faculdade do filho."
+    },
+    {
+        "id": 4,
+        "nome": "Dr. Carlos Mendes",
+        "idade": 55,
+        "renda": 45000.00,
+        "patrimonio": 2000000.00,
+        "perfil": "Arrojado",
+        "metas": "Diversificação internacional e proteção patrimonial via holding."
+    },
+    {
+        "id": 5,
+        "nome": "Ana Clara",
+        "idade": 28,
+        "renda": 3500.00,
+        "patrimonio": 10000.00,
+        "perfil": "Conservador",
+        "metas": "Juntar dinheiro para dar entrada em um apartamento pequeno."
+    },
+    {
+        "id": 6,
+        "nome": "Lucas Ferreira",
+        "idade": 32,
+        "renda": 8000.00,
+        "patrimonio": -15000.00,
+        "perfil": "Moderado",
+        "metas": "Sair das dívidas do cartão de crédito e limpar o nome."
+    },
+    {
+        "id": 7,
+        "nome": "Dona Lourdes",
+        "idade": 68,
+        "renda": 1800.00,
+        "patrimonio": 100000.00,
+        "perfil": "Conservador",
+        "metas": "Pagar um plano de saúde melhor e ajudar os netos."
+    },
+    {
+        "id": 8,
+        "nome": "Pedro Henrique",
+        "idade": 24,
+        "renda": 5000.00,
+        "patrimonio": 20000.00,
+        "perfil": "Arrojado",
+        "metas": "Viver de renda passiva com dividendos (FIRE) aos 35 anos."
+    },
+    {
+        "id": 9,
+        "nome": "Juliana Costa",
+        "idade": 38,
+        "renda": 12000.00,
+        "patrimonio": 150000.00,
+        "perfil": "Moderado",
+        "metas": "Fazer uma viagem de volta ao mundo em 2 anos."
+    },
+    {
+        "id": 10,
+        "nome": "Ricardo Oliveira",
+        "idade": 42,
+        "renda": 7000.00,
+        "patrimonio": 80000.00,
+        "perfil": "Conservador",
+        "metas": "Reserva de emergência para segurança da família."
+    },
+    {
+        "id": 11,
+        "nome": "Fernanda Lima",
+        "idade": 30,
+        "renda": 22000.00,
+        "patrimonio": 300000.00,
+        "perfil": "Arrojado",
+        "metas": "Investir em Startups e Venture Capital."
+    },
+    {
+        "id": 12,
+        "nome": "Roberto Souza",
+        "idade": 50,
+        "renda": 5500.00,
+        "patrimonio": 250000.00,
+        "perfil": "Conservador",
+        "metas": "Trocar de carro e reformar a casa."
+    },
+    {
+        "id": 13,
+        "nome": "Beatriz Santos",
+        "idade": 22,
+        "renda": 2000.00,
+        "patrimonio": 5000.00,
+        "perfil": "Moderado",
+        "metas": "Pagar curso de pós-graduação à vista."
+    },
+    {
+        "id": 14,
+        "nome": "Gustavo Rocha",
+        "idade": 35,
+        "renda": 9500.00,
+        "patrimonio": 40000.00,
+        "perfil": "Arrojado",
+        "metas": "Day Trade para complementar renda (Alerta de Risco)."
+    },
+    {
+        "id": 15,
+        "nome": "Patrícia Alves",
+        "idade": 40,
+        "renda": 18000.00,
+        "patrimonio": 600000.00,
+        "perfil": "Conservador",
+        "metas": "Comprar casa na praia para veraneio."
+    },
+    {
+        "id": 16,
+        "nome": "Thiago Martins",
+        "idade": 27,
+        "renda": 4000.00,
+        "patrimonio": 0.00,
+        "perfil": "Moderado",
+        "metas": "Começar a investir do zero com pouco dinheiro."
+    },
+    {
+        "id": 17,
+        "nome": "Sra. Helena",
+        "idade": 75,
+        "renda": 3000.00,
+        "patrimonio": 500000.00,
+        "perfil": "Conservador",
+        "metas": "Garantir que o dinheiro dure até o fim da vida (Renda Vitalícia)."
+    },
+    {
+        "id": 18,
+        "nome": "Felipe Nunes",
+        "idade": 29,
+        "renda": 11000.00,
+        "patrimonio": 100000.00,
+        "perfil": "Arrojado",
+        "metas": "Comprar Bitcoin e Ethereum para longo prazo."
+    },
+    {
+        "id": 19,
+        "nome": "Camila Dias",
+        "idade": 33,
+        "renda": 6200.00,
+        "patrimonio": 30000.00,
+        "perfil": "Moderado",
+        "metas": "Festa de casamento luxuosa em 1 ano."
+    },
+    {
+        "id": 20,
+        "nome": "André Gomes",
+        "idade": 48,
+        "renda": 25000.00,
+        "patrimonio": 1200000.00,
+        "perfil": "Moderado",
+        "metas": "Sucessão patrimonial e reduzir carga tributária."
+    },
+    {
+        "id": 21,
+        "nome": "Larissa Machado",
+        "idade": 25,
+        "renda": 3000.00,
+        "patrimonio": 1000.00,
+        "perfil": "Arrojado",
+        "metas": "Viajar para a Disney ano que vem custe o que custar."
+    },
+    {
+        "id": 22,
+        "nome": "Jorge Amado",
+        "idade": 60,
+        "renda": 10000.00,
+        "patrimonio": 400000.00,
+        "perfil": "Conservador",
+        "metas": "Manter o padrão de vida na aposentadoria."
+    },
+    {
+        "id": 23,
+        "nome": "Bruna Vieira",
+        "idade": 31,
+        "renda": 14000.00,
+        "patrimonio": 200000.00,
+        "perfil": "Arrojado",
+        "metas": "Investir em Fundos Imobiliários (FIIs) agressivos."
+    },
+    {
+        "id": 24,
+        "nome": "Eduardo Silva",
+        "idade": 36,
+        "renda": 5000.00,
+        "patrimonio": -5000.00,
+        "perfil": "Conservador",
+        "metas": "Sair do cheque especial urgente."
+    },
+    {
+        "id": 25,
+        "nome": "Mariana Costa",
+        "idade": 26,
+        "renda": 7500.00,
+        "patrimonio": 50000.00,
+        "perfil": "Moderado",
+        "metas": "Trocar de carro a cada 2 anos sem descapitalizar muito."
+    },
+    {
+        "id": 26,
+        "nome": "Rafael Pereira",
+        "idade": 23,
+        "renda": 2500.00,
+        "patrimonio": 5000.00,
+        "perfil": "Arrojado",
+        "metas": "Apostar em ações 'Small Caps' para multiplicar capital rápido."
+    },
+    {
+        "id": 27,
+        "nome": "Cristina Lobo",
+        "idade": 52,
+        "renda": 9000.00,
+        "patrimonio": 350000.00,
+        "perfil": "Conservador",
+        "metas": "Segurança total, tem pavor de perder 1 centavo."
+    },
+    {
+        "id": 28,
+        "nome": "Vinicius Junior",
+        "idade": 18,
+        "renda": 1200.00,
+        "patrimonio": 0.00,
+        "perfil": "Moderado",
+        "metas": "Juntar dinheiro para comprar uma moto."
+    },
+    {
+        "id": 29,
+        "nome": "Alice Wonderland",
+        "idade": 41,
+        "renda": 16000.00,
+        "patrimonio": 80000.00,
+        "perfil": "Arrojado",
+        "metas": "Recuperar prejuízo que teve na bolsa ano passado."
+    },
+    {
+        "id": 30,
+        "nome": "Samuel Rosa",
+        "idade": 34,
+        "renda": 4200.00,
+        "patrimonio": 15000.00,
+        "perfil": "Conservador",
+        "metas": "Fundo de educação para os filhos recém-nascidos."
+    },
+    {
+        "id": 31,
+        "nome": "Eliane Moura",
+        "idade": 59,
+        "renda": 6000.00,
+        "patrimonio": 200000.00,
+        "perfil": "Moderado",
+        "metas": "Ter renda passiva de R$ 2.000 mensais."
+    },
+    {
+        "id": 32,
+        "nome": "Caio Castro",
+        "idade": 21,
+        "renda": 1500.00,
+        "patrimonio": 0.00,
+        "perfil": "Arrojado",
+        "metas": "Investir em NFTs e Metaverso."
+    },
+    {
+        "id": 33,
+        "nome": "Lívia Andrade",
+        "idade": 29,
+        "renda": 8500.00,
+        "patrimonio": 60000.00,
+        "perfil": "Moderado",
+        "metas": "Procedimentos estéticos e viagem internacional anual."
+    },
+    {
+        "id": 34,
+        "nome": "Renato Russo",
+        "idade": 44,
+        "renda": 3000.00,
+        "patrimonio": 10000.00,
+        "perfil": "Conservador",
+        "metas": "Medo de ser demitido, quer reserva de 12 meses."
+    },
+    {
+        "id": 35,
+        "nome": "Bárbara Evans",
+        "idade": 37,
+        "renda": 13000.00,
+        "patrimonio": 400000.00,
+        "perfil": "Arrojado",
+        "metas": "Comprar imóvel para 'flipar' (comprar, reformar e vender)."
+    },
+    {
+        "id": 36,
+        "nome": "Gilberto Gil",
+        "idade": 65,
+        "renda": 20000.00,
+        "patrimonio": 1500000.00,
+        "perfil": "Conservador",
+        "metas": "Liquidez imediata, quer dinheiro na mão sempre."
+    },
+    {
+        "id": 37,
+        "nome": "Isabela Fiorentino",
+        "idade": 24,
+        "renda": 3800.00,
+        "patrimonio": 5000.00,
+        "perfil": "Moderado",
+        "metas": "Juntar para abrir o próprio negócio de moda."
+    },
+    {
+        "id": 38,
+        "nome": "Marcelo D2",
+        "idade": 46,
+        "renda": 5000.00,
+        "patrimonio": 50000.00,
+        "perfil": "Arrojado",
+        "metas": "Quer dobrar o capital em 1 ano (Alerta de Ilusão)."
+    },
+    {
+        "id": 39,
+        "nome": "Vanessa da Mata",
+        "idade": 39,
+        "renda": 10000.00,
+        "patrimonio": 120000.00,
+        "perfil": "Conservador",
+        "metas": "Pagar a escola particular das crianças adiantado."
+    },
+    {
+        "id": 40,
+        "nome": "Rodrigo Hilbert",
+        "idade": 40,
+        "renda": 50000.00,
+        "patrimonio": 5000000.00,
+        "perfil": "Moderado",
+        "metas": "Construir uma cabana autossustentável."
+    },
+    {
+        "id": 41,
+        "nome": "Sérgio Mallandro",
+        "idade": 56,
+        "renda": 8000.00,
+        "patrimonio": 20000.00,
+        "perfil": "Arrojado",
+        "metas": "Recuperar tempo perdido, quer risco alto."
+    },
+    {
+        "id": 42,
+        "nome": "Tatá Werneck",
+        "idade": 30,
+        "renda": 28000.00,
+        "patrimonio": 900000.00,
+        "perfil": "Conservador",
+        "metas": "Medo de ficar pobre de novo, quer Tesouro Selic e Ouro."
+    },
+    {
+        "id": 43,
+        "nome": "Zeca Pagodinho",
+        "idade": 63,
+        "renda": 15000.00,
+        "patrimonio": 800000.00,
+        "perfil": "Moderado",
+        "metas": "Garantir churrasco e cerveja vitalícios (Renda Fixa)."
+    },
+    {
+        "id": 44,
+        "nome": "Cláudia Raia",
+        "idade": 53,
+        "renda": 19000.00,
+        "patrimonio": 1000000.00,
+        "perfil": "Arrojado",
+        "metas": "Investimento em arte e leilões."
+    },
+    {
+        "id": 45,
+        "nome": "Neymar da Silva",
+        "idade": 20,
+        "renda": 2000.00,
+        "patrimonio": 0.00,
+        "perfil": "Arrojado",
+        "metas": "Comprar roupas de grife (Consumo Imediato)."
+    },
+    {
+        "id": 46,
+        "nome": "Ivete Sangalo",
+        "idade": 49,
+        "renda": 60000.00,
+        "patrimonio": 10000000.00,
+        "perfil": "Conservador",
+        "metas": "Preservação patrimonial e fundos exclusivos."
+    },
+    {
+        "id": 47,
+        "nome": "Luciano Huck",
+        "idade": 50,
+        "renda": 100000.00,
+        "patrimonio": 50000000.00,
+        "perfil": "Moderado",
+        "metas": "Filantropia e Impact Investing (ESG)."
+    },
+    {
+        "id": 48,
+        "nome": "Xuxa Meneghel",
+        "idade": 58,
+        "renda": 40000.00,
+        "patrimonio": 8000000.00,
+        "perfil": "Conservador",
+        "metas": "Renda fixa isenta de imposto de renda (LCI/LCA)."
+    },
+    {
+        "id": 49,
+        "nome": "Fausto Silva",
+        "idade": 70,
+        "renda": 80000.00,
+        "patrimonio": 20000000.00,
+        "perfil": "Arrojado",
+        "metas": "Ainda quer empreender em tecnologia."
+    },
+    {
+        "id": 50,
+        "nome": "Gisele Bündchen",
+        "idade": 42,
+        "renda": 90000.00,
+        "patrimonio": 30000000.00,
+        "perfil": "Moderado",
+        "metas": "Investimentos sustentáveis e terras produtivas."
+    },
+    {
+        "id": 51,
+        "nome": "Pedro Pedreiro",
+        "idade": 40,
+        "renda": 3500.00,
+        "patrimonio": 10000.00,
+        "perfil": "Conservador",
+        "metas": "Comprar ferramentas novas para trabalhar."
+    },
+    {
+        "id": 52,
+        "nome": "Joana Dark",
+        "idade": 22,
+        "renda": 1800.00,
+        "patrimonio": 1000.00,
+        "perfil": "Arrojado",
+        "metas": "Quer investir em Forex (Alerta de Risco Máximo)."
+    },
+    {
+        "id": 53,
+        "nome": "Paulo Guedes",
+        "idade": 65,
+        "renda": 30000.00,
+        "patrimonio": 5000000.00,
+        "perfil": "Arrojado",
+        "metas": "Operar opções e derivativos."
+    },
+    {
+        "id": 54,
+        "nome": "Dilma Rousseff",
+        "idade": 70,
+        "renda": 15000.00,
+        "patrimonio": 400000.00,
+        "perfil": "Conservador",
+        "metas": "Poupança e CDB de grandes bancos apenas."
+    },
+    {
+        "id": 55,
+        "nome": "Michel Temer",
+        "idade": 78,
+        "renda": 25000.00,
+        "patrimonio": 2000000.00,
+        "perfil": "Moderado",
+        "metas": "Renda vitalícia para esposa e filho pequeno."
+    },
+    {
+        "id": 56,
+        "nome": "Lula da Silva",
+        "idade": 76,
+        "renda": 20000.00,
+        "patrimonio": 1000000.00,
+        "perfil": "Conservador",
+        "metas": "Não quer dor de cabeça, prefere previdência privada."
+    },
+    {
+        "id": 57,
+        "nome": "Bolsonaro Junior",
+        "idade": 35,
+        "renda": 28000.00,
+        "patrimonio": 500000.00,
+        "perfil": "Arrojado",
+        "metas": "Investir em armas e ouro físico."
+    },
+    {
+        "id": 58,
+        "nome": "Ciro Gomes",
+        "idade": 64,
+        "renda": 18000.00,
+        "patrimonio": 800000.00,
+        "perfil": "Moderado",
+        "metas": "Investir no setor produtivo industrial."
+    },
+    {
+        "id": 59,
+        "nome": "Marina Silva",
+        "idade": 63,
+        "renda": 12000.00,
+        "patrimonio": 300000.00,
+        "perfil": "Conservador",
+        "metas": "Fundos ESG e Títulos Verdes (Green Bonds)."
+    },
+    {
+        "id": 60,
+        "nome": "João Doria",
+        "idade": 60,
+        "renda": 50000.00,
+        "patrimonio": 10000000.00,
+        "perfil": "Arrojado",
+        "metas": "Multiplicar patrimônio com Private Equity."
+    },
+    {
+        "id": 61,
+        "nome": "Felipe Neto",
+        "idade": 34,
+        "renda": 80000.00,
+        "patrimonio": 5000000.00,
+        "perfil": "Arrojado",
+        "metas": "Investir em tecnologia e mídia."
+    },
+    {
+        "id": 62,
+        "nome": "Whindersson Nunes",
+        "idade": 27,
+        "renda": 60000.00,
+        "patrimonio": 4000000.00,
+        "perfil": "Moderado",
+        "metas": "Ajudar família e investir em imóveis no Piauí."
+    },
+    {
+        "id": 63,
+        "nome": "Anitta Machado",
+        "idade": 29,
+        "renda": 150000.00,
+        "patrimonio": 20000000.00,
+        "perfil": "Arrojado",
+        "metas": "Carreira internacional e Nubank (Renda Variável)."
+    },
+    {
+        "id": 64,
+        "nome": "Casimiro Miguel",
+        "idade": 28,
+        "renda": 40000.00,
+        "patrimonio": 1000000.00,
+        "perfil": "Moderado",
+        "metas": "Comprar Vasco da Gama (Metas inusitadas/Consumo)."
+    },
+    {
+        "id": 65,
+        "nome": "Gaules Borba",
+        "idade": 38,
+        "renda": 50000.00,
+        "patrimonio": 3000000.00,
+        "perfil": "Conservador",
+        "metas": "Já passou fome, quer segurança extrema e liquidez."
+    },
+    {
+        "id": 66,
+        "nome": "Alok Petrillo",
+        "idade": 30,
+        "renda": 70000.00,
+        "patrimonio": 8000000.00,
+        "perfil": "Arrojado",
+        "metas": "Investimentos em games e blockchain."
+    },
+    {
+        "id": 67,
+        "nome": "Marília Mendonça (Fã)",
+        "idade": 25,
+        "renda": 3000.00,
+        "patrimonio": 5000.00,
+        "perfil": "Conservador",
+        "metas": "Juntar dinheiro para ir a todos os shows sertanejos."
+    },
+    {
+        "id": 68,
+        "nome": "Gusttavo Lima",
+        "idade": 32,
+        "renda": 100000.00,
+        "patrimonio": 15000000.00,
+        "perfil": "Arrojado",
+        "metas": "Agronegócio e fazendas de soja."
+    },
+    {
+        "id": 69,
+        "nome": "Juliette Freire",
+        "idade": 31,
+        "renda": 45000.00,
+        "patrimonio": 2000000.00,
+        "perfil": "Conservador",
+        "metas": "Cuidar da mãe e comprar casa própria."
+    },
+    {
+        "id": 70,
+        "nome": "Gil do Vigor",
+        "idade": 30,
+        "renda": 35000.00,
+        "patrimonio": 1500000.00,
+        "perfil": "Moderado",
+        "metas": "PhD nos EUA e investimentos em dólar."
+    },
+    {
+        "id": 71,
+        "nome": "Amanda Enfermeira",
+        "idade": 40,
+        "renda": 5000.00,
+        "patrimonio": 20000.00,
+        "perfil": "Conservador",
+        "metas": "Reserva para caso fique doente e não possa trabalhar."
+    },
+    {
+        "id": 72,
+        "nome": "Bruno Uber",
+        "idade": 28,
+        "renda": 3500.00,
+        "patrimonio": 0.00,
+        "perfil": "Moderado",
+        "metas": "Trocar o carro para categoria Black e ganhar mais."
+    },
+    {
+        "id": 73,
+        "nome": "Carla Professora",
+        "idade": 50,
+        "renda": 6000.00,
+        "patrimonio": 150000.00,
+        "perfil": "Conservador",
+        "metas": "Complementar a aposentadoria do estado."
+    },
+    {
+        "id": 74,
+        "nome": "Diego Motoboy",
+        "idade": 24,
+        "renda": 2800.00,
+        "patrimonio": 2000.00,
+        "perfil": "Arrojado",
+        "metas": "Quer investir tudo em cripto para parar de fazer entrega."
+    },
+    {
+        "id": 75,
+        "nome": "Elza Aposentada",
+        "idade": 75,
+        "renda": 1212.00,
+        "patrimonio": 5000.00,
+        "perfil": "Conservador",
+        "metas": "Comprar remédios e ajudar neto desempregado."
+    },
+    {
+        "id": 76,
+        "nome": "Fábio Estagiário",
+        "idade": 20,
+        "renda": 1000.00,
+        "patrimonio": 0.00,
+        "perfil": "Moderado",
+        "metas": "Comprar um notebook gamer."
+    },
+    {
+        "id": 77,
+        "nome": "Gerson Mecânico",
+        "idade": 45,
+        "renda": 7000.00,
+        "patrimonio": 80000.00,
+        "perfil": "Moderado",
+        "metas": "Ampliar a oficina e comprar elevador automotivo."
+    },
+    {
+        "id": 78,
+        "nome": "Hélio Padeiro",
+        "idade": 55,
+        "renda": 4000.00,
+        "patrimonio": 50000.00,
+        "perfil": "Conservador",
+        "metas": "Reformar o telhado da casa."
+    },
+    {
+        "id": 79,
+        "nome": "Iara Manicure",
+        "idade": 32,
+        "renda": 3000.00,
+        "patrimonio": 5000.00,
+        "perfil": "Conservador",
+        "metas": "Montar salão próprio na garagem."
+    },
+    {
+        "id": 80,
+        "nome": "Jonas Porteiro",
+        "idade": 48,
+        "renda": 2200.00,
+        "patrimonio": 10000.00,
+        "perfil": "Moderado",
+        "metas": "Comprar terreno no interior parcelado."
+    },
+    {
+        "id": 81,
+        "nome": "Kátia Costureira",
+        "idade": 60,
+        "renda": 1800.00,
+        "patrimonio": 30000.00,
+        "perfil": "Conservador",
+        "metas": "Trocar máquina de costura industrial."
+    },
+    {
+        "id": 82,
+        "nome": "Leo Tatuador",
+        "idade": 29,
+        "renda": 8000.00,
+        "patrimonio": 40000.00,
+        "perfil": "Arrojado",
+        "metas": "Viajar para convenções de tatuagem na Europa."
+    },
+    {
+        "id": 83,
+        "nome": "Mara Diarista",
+        "idade": 42,
+        "renda": 2500.00,
+        "patrimonio": 1000.00,
+        "perfil": "Conservador",
+        "metas": "Pagar curso de inglês para a filha."
+    },
+    {
+        "id": 84,
+        "nome": "Nair Cozinheira",
+        "idade": 50,
+        "renda": 3200.00,
+        "patrimonio": 15000.00,
+        "perfil": "Conservador",
+        "metas": "Abrir delivery de marmitas."
+    },
+    {
+        "id": 85,
+        "nome": "Otávio Caminhoneiro",
+        "idade": 52,
+        "renda": 9000.00,
+        "patrimonio": 100000.00,
+        "perfil": "Moderado",
+        "metas": "Trocar o caminhão por um mais novo."
+    },
+    {
+        "id": 86,
+        "nome": "Paula Dentista",
+        "idade": 35,
+        "renda": 15000.00,
+        "patrimonio": 200000.00,
+        "perfil": "Moderado",
+        "metas": "Comprar equipamentos modernos para o consultório."
+    },
+    {
+        "id": 87,
+        "nome": "Quinho Barbeiro",
+        "idade": 26,
+        "renda": 4000.00,
+        "patrimonio": 8000.00,
+        "perfil": "Arrojado",
+        "metas": "Franquear a barbearia."
+    },
+    {
+        "id": 88,
+        "nome": "Rosa Ambulante",
+        "idade": 45,
+        "renda": 2000.00,
+        "patrimonio": 500.00,
+        "perfil": "Conservador",
+        "metas": "Regularizar o ponto de venda."
+    },
+    {
+        "id": 89,
+        "nome": "Silvio Taxista",
+        "idade": 62,
+        "renda": 3500.00,
+        "patrimonio": 80000.00,
+        "perfil": "Conservador",
+        "metas": "Vender a licença e se aposentar."
+    },
+    {
+        "id": 90,
+        "nome": "Tânia Vendedora",
+        "idade": 38,
+        "renda": 3000.00,
+        "patrimonio": 5000.00,
+        "perfil": "Moderado",
+        "metas": "Bater meta de vendas e ganhar comissão para viajar."
+    },
+    {
+        "id": 91,
+        "nome": "Ubirajara Índio",
+        "idade": 40,
+        "renda": 2000.00,
+        "patrimonio": 0.00,
+        "perfil": "Conservador",
+        "metas": "Vender artesanato online."
+    },
+    {
+        "id": 92,
+        "nome": "Valdir Pedreiro",
+        "idade": 55,
+        "renda": 4500.00,
+        "patrimonio": 30000.00,
+        "perfil": "Conservador",
+        "metas": "Construir casa para alugar no fundo do terreno."
+    },
+    {
+        "id": 93,
+        "nome": "Wesley Cantor",
+        "idade": 25,
+        "renda": 5000.00,
+        "patrimonio": 10000.00,
+        "perfil": "Arrojado",
+        "metas": "Gravar DVD ao vivo."
+    },
+    {
+        "id": 94,
+        "nome": "Ximbinha Guitarrista",
+        "idade": 48,
+        "renda": 10000.00,
+        "patrimonio": 200000.00,
+        "perfil": "Moderado",
+        "metas": "Montar estúdio de gravação em casa."
+    },
+    {
+        "id": 95,
+        "nome": "Yuri Gamer",
+        "idade": 17,
+        "renda": 500.00,
+        "patrimonio": 0.00,
+        "perfil": "Arrojado",
+        "metas": "Comprar placa de vídeo RTX 4090."
+    },
+    {
+        "id": 96,
+        "nome": "Zilda Costureira",
+        "idade": 70,
+        "renda": 1500.00,
+        "patrimonio": 50000.00,
+        "perfil": "Conservador",
+        "metas": "Reformar o banheiro para acessibilidade."
+    },
+    {
+        "id": 97,
+        "nome": "Padre Marcelo",
+        "idade": 50,
+        "renda": 6000.00,
+        "patrimonio": 0.00,
+        "perfil": "Conservador",
+        "metas": "Ajudar nas obras da paróquia."
+    },
+    {
+        "id": 98,
+        "nome": "Pastor Cláudio",
+        "idade": 45,
+        "renda": 8000.00,
+        "patrimonio": 100000.00,
+        "perfil": "Moderado",
+        "metas": "Publicar livro independente."
+    },
+    {
+        "id": 99,
+        "nome": "Mãe Dinah (Espírita)",
+        "idade": 60,
+        "renda": 4000.00,
+        "patrimonio": 50000.00,
+        "perfil": "Conservador",
+        "metas": "Garantir estabilidade na velhice."
+    },
+    {
+        "id": 100,
+        "nome": "Zé Ninguém",
+        "idade": 30,
+        "renda": 0.00,
+        "patrimonio": 0.00,
+        "perfil": "Conservador",
+        "metas": "Conseguir o primeiro emprego."
+    }
+]

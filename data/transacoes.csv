@@ -1,0 +1,12 @@
+data, descricao, categoria, valor, tipo
+2026-01-10, aluguel, despesa, 1000, saída
+2026-01-10, salário, receita, 2000, entrada
+2026-01-10, supermercado, despesa, 100, saída
+2026-01-10, cartão de crédito, despesa, 50, saída
+2026-01-10, pagamento de boleto, despesa, 100, saída
+2026-01-10, reembolso de cartão de crédito, receita, 50, entrada
+2026-01-10, transferência, receita, 100, entrada
+2026-01-10, transferência, despesa, 100, saída
+2026-01-10, recebimento de parcela, receita, 100, entrada
+2026-01-10, aposentadoria, receita, 100, entrada
+

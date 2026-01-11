@@ -1,0 +1,72 @@
+[
+  {
+    "id": "CDB001",
+    "nome": "CDB Banco Seguro - Liquidez Diária",
+    "categoria": "Renda Fixa",
+    "risk_score": 1,
+    "liquidez": "D+0",
+    "vencimento_anos": 2,
+    "aplicacao_minima": 100.00,
+    "rentabilidade": "100% CDI"
+  },
+  {
+    "id": "TS001",
+    "nome": "Tesouro Selic 2029",
+    "categoria": "Renda Fixa",
+    "risk_score": 1,
+    "liquidez": "D+1",
+    "vencimento_anos": 3,
+    "aplicacao_minima": 150.00,
+    "rentabilidade": "Selic + 0.1%"
+  },
+  {
+    "id": "CDB002",
+    "nome": "CDB Turbo Max 120% CDI",
+    "categoria": "Renda Fixa",
+    "risk_score": 3,
+    "liquidez": "Vencimento",
+    "vencimento_anos": 2,
+    "aplicacao_minima": 1000.00,
+    "rentabilidade": "120% CDI"
+  },
+  {
+    "id": "FII001",
+    "nome": "Maxi Renda FII (MXRF11)",
+    "categoria": "Renda Variável",
+    "risk_score": 5,
+    "liquidez": "D+2",
+    "vencimento_anos": 99,
+    "aplicacao_minima": 10.00,
+    "rentabilidade": "Variável"
+  },
+  {
+    "id": "ACAO001",
+    "nome": "Petrobras PN (PETR4)",
+    "categoria": "Renda Variável",
+    "risk_score": 8,
+    "liquidez": "D+2",
+    "vencimento_anos": 99,
+    "aplicacao_minima": 30.00,
+    "rentabilidade": "Variável"
+  },
+  {
+    "id": "CRYPTO001",
+    "nome": "Bitcoin (BTC)",
+    "categoria": "Criptoativo",
+    "risk_score": 10,
+    "liquidez": "D+0",
+    "vencimento_anos": 99,
+    "aplicacao_minima": 50.00,
+    "rentabilidade": "Variável"
+  },
+  {
+    "id": "LCI001",
+    "nome": "LCI Isenta 90% CDI",
+    "categoria": "Renda Fixa",
+    "risk_score": 2,
+    "liquidez": "90 dias",
+    "vencimento_anos": 1,
+    "aplicacao_minima": 5000.00,
+    "rentabilidade": "90% CDI Isento IR"
+  }
+]
