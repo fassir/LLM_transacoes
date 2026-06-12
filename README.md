@@ -1,230 +1,278 @@
-# 🤖 Banking Transaction AI Bot
+<div align="center">
 
-Este projeto é um assistente financeiro inteligente desenvolvido em **Python** que utiliza **IA Generativa local (Ollama)** para oferecer consultoria financeira personalizada. O sistema atua com três personas distintas diretamente integradas ao modelo de IA.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F9BD4,50:2E75B6,100:16265F&height=200&section=header&text=LLM_transacoes&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Bot%20Financeiro%20Inteligente%20com%20IA%20Generativa%20Local&descAlignY=58&descSize=18" />
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![Ollama](https://img.shields.io/badge/AI-Ollama-orange)
+</div>
 
-## 🎯 Modos de Operação
+<div align="center">
 
-O bot possui três "personalidades" especializadas, definidas por prompts de sistema rigorosos:
+[![Python](https://img.shields.io/badge/Python-3.10%2B-1F9BD4?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Ollama](https://img.shields.io/badge/Ollama-LLM%20Local-2E75B6?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.ai)
+[![Docker](https://img.shields.io/badge/Docker-Compose-16265F?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
+[![n8n](https://img.shields.io/badge/n8n-Automação-1F9BD4?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io)
+[![CustomTkinter](https://img.shields.io/badge/CustomTkinter-UI%20Moderna-2E75B6?style=for-the-badge&logo=python&logoColor=white)](#)
 
-### 1. 🛡️ Alertas de Gastos (Financial Controller)
-*   **Função:** Auditor financeiro rigoroso.
-*   **Objetivo:** Evitar compras por impulso e desperdícios.
-*   **Comportamento:** Analisa o custo de oportunidade (tempo de trabalho vs preço), diferencia desejo de necessidade e sugere alternativas mais baratas.
-
-### 2. 📈 Consultoria de Investimentos (Robo-Advisor)
-*   **Função:** Consultor Sênior de Investimentos.
-*   **Objetivo:** Cruzar o perfil do cliente com produtos financeiros adequados.
-*   **Lógica:** Verifica liquidez, risco (suitability) e acessibilidade antes de sugerir qualquer produto. Baseia-se em uma base de dados local (`produtos financeiros.json`).
-
-### 3. 🎯 Planejamento de Metas (Strategist)
-*   **Função:** Estrategista de Produtividade (Métodos Ágeis).
-*   **Objetivo:** Transformar sonhos em planos SMART (Específico, Mensurável, Atingível, Relevante, Temporal).
-*   **Comportamento:** Quebra grandes objetivos em micro-passos executáveis e prevê obstáculos.
+</div>
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 🧠 Sobre o Projeto
 
-*   **Linguagem:** Python 3.x
-*   **Interface Gráfica (GUI):** CustomTkinter (Visual moderno e responsivo)
-*   **Motor de IA:** Ollama (LLM rodando localmente, ex: Llama 3, Mistral)
-*   **Manipulação de Dados:** Pandas
+> **LLM_transacoes** é um bot financeiro inteligente que utiliza **IA Generativa totalmente local** via Ollama — sem envio de dados para a nuvem, com total privacidade e controle sobre seus dados financeiros.
 
----
+O sistema opera com **três personas especializadas**, cada uma com comportamento, tom e objetivos distintos, permitindo análises financeiras completas: desde alertas de gastos até estratégias de investimento e planejamento de metas de longo prazo.
 
-## 📂 Estrutura do Projeto
+<div align="center">
 
 ```
-📦 LLM_transacoes
- ┣ 📂 data/                 # Base de conhecimento e Prompts
- ┃ ┣ 📜 Alertas de gastos.txt
- ┃ ┣ 📜 Consultoria de Investimentos.txt
- ┃ ┣ 📜 Foco em planejamento de Metas.txt
- ┃ ┣ 📜 cruzamento.txt      # Regras de lógica para investimentos
- ┃ ┣ 📜 produtos financeiros.json
- ┃ ┗ 📜 perfilDeInvestidor.json
- ┣ 📂 src/                  # Código Fonte
- ┃ ┣ 📂 logic/              # Lógica de Negócio (IA, Dados)
- ┃ ┣ 📂 ui/                 # Interface Gráfica
- ┃ ┗ 📜 main.py             # Ponto de entrada
- ┣ 📜 requirements.txt      # Dependências Python
- ┗ 📜 README.md             # Este arquivo
+┌─────────────────────────────────────────────────────────────┐
+│                    LLM_TRANSACOES                           │
+│                                                             │
+│   Transações ──► Contexto Dinâmico ──► Ollama (LLM Local)  │
+│                        │                      │            │
+│              ┌─────────┴──────────┐           │            │
+│              │  Injeção de Prompts│◄──── txt  │            │
+│              │  (data/prompts/)   │           │            │
+│              └────────────────────┘           ▼            │
+│                                        Resposta IA         │
+│                                             │              │
+│                              ┌──────────────┴───────────┐  │
+│                              │   Interface CustomTkinter │  │
+│                              └──────────────────────────┘  │
+└─────────────────────────────────────────────────────────────┘
 ```
+
+</div>
 
 ---
 
-## 🚀 Como Executar
+## 🎭 As 3 Personas
+
+<div align="center">
+
+| Persona | Papel | Foco Principal |
+|:---:|:---|:---|
+| 💼 **Financial Controller** | Analista de gastos | Alertas de despesas, limites orçamentários, relatórios de consumo |
+| 📈 **Robo-Advisor** | Consultor de investimentos | Produtos financeiros, perfil de risco, RAG com base de conhecimento |
+| 🎯 **Strategist** | Planejador financeiro | Metas SMART, projeções de longo prazo, análise de progresso |
+
+</div>
+
+---
+
+## ⚙️ Como Funciona
+
+<details>
+<summary>🔄 Injeção de Contexto Dinâmica</summary>
+
+<br>
+
+O sistema carrega **prompts de arquivos `.txt`** em tempo de execução, permitindo alterar o comportamento do LLM sem modificar o código-fonte:
+
+```
+data/
+├── prompts/
+│   ├── financial_controller.txt   # Persona: alertas de gastos
+│   ├── robo_advisor.txt           # Persona: investimentos
+│   └── strategist.txt             # Persona: metas SMART
+└── knowledge_base/
+    ├── perfil_investidor.txt      # RAG: perfil do usuário
+    ├── produtos_financeiros.txt   # RAG: produtos disponíveis
+    └── regras_investimento.txt    # RAG: regras e critérios
+```
+
+</details>
+
+<details>
+<summary>🧩 RAG Simplificado (Modo Investimentos)</summary>
+
+<br>
+
+No modo **Robo-Advisor**, o sistema implementa um **RAG (Retrieval-Augmented Generation) simplificado**:
+
+```python
+# Fluxo RAG no modo investimentos
+contexto = carregar_perfil_investidor()     # perfil + histórico
+produtos = carregar_produtos_financeiros()  # fundos, ações, FIIs
+regras   = carregar_regras_investimento()   # critérios e limites
+
+prompt_final = f"""
+{persona_robo_advisor}
+
+CONTEXTO DO USUÁRIO:
+{contexto}
+
+PRODUTOS DISPONÍVEIS:
+{produtos}
+
+REGRAS:
+{regras}
+
+PERGUNTA: {query_usuario}
+"""
+resposta = ollama.chat(model="llama3", messages=[{"role": "user", "content": prompt_final}])
+```
+
+</details>
+
+<details>
+<summary>🤖 Automação com n8n</summary>
+
+<br>
+
+O **n8n** (executado via Docker) gerencia os fluxos de automação e mensageria:
+
+- 📩 Recebimento de transações por webhook
+- 🔁 Processamento e roteamento para a persona correta
+- 📤 Envio de respostas e alertas
+- 📅 Agendamentos e relatórios periódicos
+
+</details>
+
+---
+
+## 🛠️ Stack de Tecnologias
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=python,docker&theme=dark)](https://skillicons.dev)
+
+</div>
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.10+-1F9BD4?style=flat-square&logo=python&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-LLM%20Local-2E75B6?style=flat-square&logoColor=white)
+![CustomTkinter](https://img.shields.io/badge/CustomTkinter-UI-16265F?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-1F9BD4?style=flat-square&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-Automação-2E75B6?style=flat-square&logo=n8n&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-Dados-aebcd4?style=flat-square&logo=json&logoColor=white)
+
+</div>
+
+---
+
+## 📦 Instalação e Execução
 
 ### Pré-requisitos
-1.  **Python 3.10+** instalado.
-2.  **Ollama** instalado e rodando.
-    *   Execute `ollama serve` no terminal.
-    *   Garanta que tenha um modelo baixado (ex: `ollama pull llama3`).
 
-### Instalação
-
-1.  **Clone o repositório:**
-    ```bash
-    git clone https://github.com/seu-usuario/LLM_transacoes.git
-    cd LLM_transacoes
-    ```
-
-2.  **Crie e ative o ambiente virtual:**
-    ```bash
-    # Windows
-    python -m venv venv
-    .\venv\Scripts\Activate
-    ```
-
-3.  **Instale as dependências:**
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-### Execução
-
-1.  Certifique-se que o Ollama está rodando.
-2.  Inicie a aplicação:
-    ```bash
-    python src/main.py
-    ```
-
----
-
-## 🧠 Como Funciona o Motor de IA
-
-O sistema utiliza **Injeção de Contexto Dinâmica**. Ao selecionar um modo, o arquivo de texto correspondente em `data/` é carregado como *System Prompt*.
-
-No modo de **Investimentos**, o sistema realiza um passo adicional (RAG simplificado):
-1.  Lê o perfil do usuário.
-2.  Lê a lista de produtos disponíveis.
-3.  Injeta ambos no prompt junto com as regras de lógica (`cruzamento.txt`).
-4.  O LLM processa e retorna apenas recomendações que respeitam as regras matemáticas.
-
----
-
-## 📝 Licença
-
-Este projeto é de uso educacional e demonstrativo.
-
-Este projeto é um assistente financeiro inteligente desenvolvido em **Python** que utiliza **IA Generativa local (Ollama)** para oferecer consultoria financeira personalizada. O sistema foi projetado para atuar com três personas distintas, garantindo rigor técnico e alinhamento com os objetivos do usuário.
-
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![Ollama](https://img.shields.io/badge/AI-Ollama-orange)
-![n8n](https://img.shields.io/badge/Workflow-n8n-red)
-![Docker](https://img.shields.io/badge/Container-Docker-blue)
-
-## 🎯 Modos de Operação
-
-O bot possui três "personalidades" especializadas, definidas por prompts de sistema rigorosos:
-
-### 1. 🛡️ Alertas de Gastos (Financial Controller)
-*   **Função:** Auditor financeiro rigoroso.
-*   **Objetivo:** Evitar compras por impulso e desperdícios.
-*   **Comportamento:** Analisa o custo de oportunidade (tempo de trabalho vs preço), diferencia desejo de necessidade e sugere alternativas mais baratas.
-
-### 2. 📈 Consultoria de Investimentos (Robo-Advisor)
-*   **Função:** Consultor Sênior de Investimentos.
-*   **Objetivo:** Cruzar o perfil do cliente com produtos financeiros adequados.
-*   **Lógica:** Verifica liquidez, risco (suitability) e acessibilidade antes de sugerir qualquer produto. Baseia-se em uma base de dados local (`produtos financeiros.json`).
-
-### 3. 🎯 Planejamento de Metas (Strategist)
-*   **Função:** Estrategista de Produtividade (Métodos Ágeis).
-*   **Objetivo:** Transformar sonhos em planos SMART (Específico, Mensurável, Atingível, Relevante, Temporal).
-*   **Comportamento:** Quebra grandes objetivos em micro-passos executáveis e prevê obstáculos.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-*   **Linguagem:** Python 3.x
-*   **Interface Gráfica (GUI):** CustomTkinter (Visual moderno e responsivo)
-*   **Motor de IA:** Ollama (LLM rodando localmente, ex: Llama 3, Mistral)
-*   **Manipulação de Dados:** Pandas
-*   **Automação/Mensageria:** n8n (via Docker)
-
----
-
-## 📂 Estrutura do Projeto
-
-```
-📦 LLM_transacoes
- ┣ 📂 data/                 # Base de conhecimento e Prompts
- ┃ ┣ 📜 Alertas de gastos.txt
- ┃ ┣ 📜 Consultoria de Investimentos.txt
- ┃ ┣ 📜 Foco em planejamento de Metas.txt
- ┃ ┣ 📜 cruzamento.txt      # Regras de lógica para investimentos
- ┃ ┣ 📜 produtos financeiros.json
- ┃ ┗ 📜 perfilDeInvestidor.json
- ┣ 📂 src/                  # Código Fonte
- ┃ ┣ 📂 logic/              # Lógica de Negócio (IA, Dados)
- ┃ ┣ 📂 ui/                 # Interface Gráfica
- ┃ ┗ 📜 main.py             # Ponto de entrada
- ┣ 📜 docker-compose.yml    # Configuração do n8n
- ┣ 📜 requirements.txt      # Dependências Python
- ┗ 📜 README.md             # Este arquivo
-```
-
----
-
-## 🚀 Como Executar
-
-### Pré-requisitos
-1.  **Python** instalado.
-2.  **Docker Desktop** instalado (para o n8n).
-3.  **Ollama** instalado e rodando.
-    *   Execute `ollama serve` no terminal.
-    *   Garanta que tenha um modelo baixado: `ollama pull llama3`.
-
-### Instalação
-
-1.  **Clone o repositório:**
-    ```bash
-    git clone https://github.com/seu-usuario/LLM_transacoes.git
-    cd LLM_transacoes
-    ```
-
-2.  **Suba o container do n8n:**
-    ```bash
-    docker-compose up -d
-    ```
-
-3.  **Crie e ative o ambiente virtual:**
-    ```bash
-    # Windows
-    python -m venv venv
-    .\venv\Scripts\Activate
-    ```
-
-4.  **Instale as dependências:**
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-### Execução
-
-Inicie a aplicação:
 ```bash
-python src/main.py
+# 1. Clone o repositório
+git clone https://github.com/fassir/LLM_transacoes.git
+cd LLM_transacoes
+
+# 2. Crie e ative o ambiente virtual
+python -m venv venv
+source venv/bin/activate       # Linux/macOS
+# venv\Scripts\activate        # Windows
+
+# 3. Instale as dependências Python
+pip install -r requirements.txt
+```
+
+### Configurando o Ollama
+
+```bash
+# Instale o Ollama
+curl -fsSL https://ollama.ai/install.sh | sh
+
+# Baixe o modelo (ex: llama3, mistral, phi3)
+ollama pull llama3
+
+# Verifique se está rodando
+ollama list
+```
+
+### Subindo o n8n via Docker
+
+```bash
+# Suba os serviços de automação
+docker compose up -d
+
+# Verifique os containers
+docker ps
+```
+
+### Iniciando a Aplicação
+
+```bash
+# Execute a interface principal
+python src/ui/app.py
 ```
 
 ---
 
-## 🧠 Como Funciona o Motor de IA
+## ✨ Funcionalidades
 
-O sistema utiliza **Injeção de Contexto Dinâmica**. Ao selecionar um modo, o arquivo de texto correspondente em `data/` é carregado como *System Prompt*.
+<div align="center">
 
-No modo de **Investimentos**, o sistema realiza um passo adicional (RAG simplificado):
-1.  Lê o perfil do usuário.
-2.  Lê a lista de produtos disponíveis.
-3.  Injeta ambos no prompt junto com as regras de lógica (`cruzamento.txt`).
-4.  O LLM processa e retorna apenas recomendações que respeitam as regras matemáticas.
+| Funcionalidade | Descrição | Status |
+|:---|:---|:---:|
+| 💼 Persona Financial Controller | Análise e alertas de gastos em tempo real | ✅ |
+| 📈 Persona Robo-Advisor | Sugestões de investimento com RAG | ✅ |
+| 🎯 Persona Strategist | Planejamento de metas SMART | ✅ |
+| 🔒 IA 100% Local | Sem envio de dados para a nuvem | ✅ |
+| 🔄 Injeção de Contexto Dinâmica | Prompts carregados de arquivos txt | ✅ |
+| 🧩 RAG Simplificado | Perfil + Produtos + Regras → LLM | ✅ |
+| 🖥️ Interface CustomTkinter | UI moderna e responsiva | ✅ |
+| 🤖 Automação n8n | Fluxos e mensageria via Docker | ✅ |
+| 📊 Relatórios Periódicos | Agendamentos automáticos | ✅ |
+
+</div>
 
 ---
 
-## 📝 Licença
+## 📂 Estrutura de Arquivos
 
-Este projeto é de uso educacional e demonstrativo.
+```
+LLM_transacoes/
+├── 📁 data/
+│   ├── 📁 prompts/
+│   │   ├── financial_controller.txt
+│   │   ├── robo_advisor.txt
+│   │   └── strategist.txt
+│   └── 📁 knowledge_base/
+│       ├── perfil_investidor.txt
+│       ├── produtos_financeiros.txt
+│       └── regras_investimento.txt
+├── 📁 src/
+│   ├── 📁 logic/
+│   │   ├── llm_client.py          # Integração Ollama
+│   │   ├── context_injector.py    # Injeção de contexto dinâmica
+│   │   ├── rag_engine.py          # RAG simplificado
+│   │   └── personas.py            # Gerenciamento de personas
+│   └── 📁 ui/
+│       ├── app.py                 # Entrada principal
+│       ├── main_window.py         # Janela principal CustomTkinter
+│       └── components/            # Componentes reutilizáveis
+├── 📁 n8n/
+│   └── workflows/                 # Fluxos n8n exportados
+├── docker-compose.yml
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## 👤 Autor
+
+<div align="center">
+
+<img src="https://github.com/fassir.png" width="100" style="border-radius:50%"/>
+
+**Fabio Piassi**
+
+[![GitHub](https://img.shields.io/badge/GitHub-fassir-1F9BD4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fassir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabio%20Piassi-2E75B6?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/fassir)
+
+*Física • Ciência de Dados • DevSecOps • Inteligência Artificial*
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16265F,50:2E75B6,100:1F9BD4&height=120&section=footer" />
+
+</div>
